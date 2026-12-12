@@ -1,0 +1,11 @@
+# Mbed / Keil Studio build output
+BUILD/
+cmake_build/
+mbed-os/
+*.bin
+*.hex
+*.elf
+*.map
+.mbed
+.vscode/
+.DS_Store
